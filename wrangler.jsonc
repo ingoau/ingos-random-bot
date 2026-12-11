@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ingos-random-bot",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true }
+  // Secrets (wrangler secret put): SLACK_SIGNING_SECRET, SLACK_BOT_TOKEN
+}
